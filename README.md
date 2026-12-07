@@ -1,7 +1,9 @@
 # Hotel Booking System: Database
 
 A relational database for running a small hotel: rooms, clients, reservations, extra services, payments, housekeeping, maintenance and reviews. Built in **MySQL/MariaDB**, with the business logic in **stored procedures**, **functions** and **views**, so the database itself enforces the hotel's rules.
-##NOTE: This was built during my 3rd semester in University of Prishtina. I decided to share this in GitHub. I only used Claude to make a repository out of it, **NOT THE ACTUAL DATABASE CODE**
+
+## NOTE:
+This was built during my 3rd semester in the University of Prishtina. I decided to share this in GitHub in my 5th semester. I only used Claude to make a repository out of it, **THE ACTUAL DATABASE CODE WAS NOT MADE WITH CLAUDE**.
 
 ## What's inside
 
